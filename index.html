@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Marvel'API</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="relative min-h-screen flex flex-col items-center justify-center text-white">
+  <div class="absolute inset-0">
+    <img src="https://play-lh.googleusercontent.com/eZgv3jWpjbRvFpU5inDXPbqZKcIBaOM_enTsf4vpwsiG92O2KEWtx4Lj7PoNibH5VsM=w3840-h2160-rw" 
+         class="w-full h-full object-cover" alt="Marvel background">
+    <div class="absolute inset-0 bg-black bg-opacity-70"></div>
+  </div>
+
+  <div class="relative z-10 flex flex-col items-center">
+    <h1 class="text-5xl font-extrabold text-red-600 mb-8 drop-shadow-lg">MARVEL</h1>
+
+    <input id="searchInput" type="text" placeholder="Введите имя персонажа"
+      class="p-3 rounded-xl text-black w-80 mb-4">
+
+    <button id="searchBtn" 
+      class="bg-red-600 hover:bg-red-700 px-6 py-3 rounded-xl font-bold">Искать</button>
+
+    <div class="mt-6 flex gap-6">
+      <a href="characters.html" class="bg-gray-800 hover:bg-gray-700 px-6 py-3 rounded-xl">Персонажи</a>
+      <a href="characters.html?type=comics" class="bg-gray-800 hover:bg-gray-700 px-6 py-3 rounded-xl">Комиксы</a>
+    </div>
+  </div>
+
+  <script src="jsIndex.js"></script>
+</body>
+</html>
